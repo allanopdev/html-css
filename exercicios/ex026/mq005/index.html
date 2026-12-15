@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Query</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
     <link rel="stylesheet" href="estilos/style.css">
 </head>
 <body>
     <header>
         <h1>Meu Site</h1>
-        <menu>
+        <i id="burguer" class="material-icons" onclick="clickMenu()">menu</i>
+        <menu id="itens">
             <ul>
                 <li><a href="">Opção 1</a></li>
                 <li><a href="">Opção 2</a></li>
@@ -22,12 +24,21 @@
     <main>
         <article>
             <h2>Testando Media Queries</h2>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nam, labore eius amet asperiores voluptas nostrum perferendis recusandae, magni culpa molestias quas id qui veniam delectus, sint natus ipsa. Quas, recusandae?</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nam, labore eius amet asperiores voluptas nostrum perferendis recusandae, magni culpa molestias quas id qui veniam delectus, sint natus ipsa. Quas, recusandae? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos natus vitae deserunt deleniti distinctio placeat tenetur mollitia tempora laboriosam! Ut rem eaque molestiae eos laboriosam. Consequuntur ipsam iste numquam consectetur.</p>
 
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque officia eos quidem esse deserunt excepturi repellat inventore autem ea id consequuntur, adipisci harum aperiam laborum maxime asperiores odio sunt error!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque officia eos quidem esse deserunt excepturi repellat inventore autem ea id consequuntur, adipisci harum aperiam laborum maxime asperiores odio sunt error! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam iusto voluptate soluta. Autem, dignissimos, ab numquam quae, quam odit fugiat recusandae culpa harum quia fuga delectus facilis veniam sequi ipsam?</p>
 
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae voluptas, reiciendis in debitis quis beatae alias? Hic ea, nam delectus asperiores odio corrupti rerum nobis veritatis nulla fugit, reprehenderit repellat!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae voluptas, reiciendis in debitis quis beatae alias? Hic ea, nam delectus asperiores odio corrupti rerum nobis veritatis nulla fugit, reprehenderit repellat! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem, temporibus aperiam voluptas illum quam ducimus recusandae sapiente similique libero eum laudantium, facere unde? Iusto modi veritatis nemo quod. Est, unde?</p>
         </article>
     </main>
+    <script>
+        function clickMenu() {
+            if (itens.style.display == 'block'){
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
 </body>
 </html>
